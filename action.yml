@@ -89,6 +89,7 @@ runs:
           https://github.com/liustack/beastjs
           https://github.com/pocket-nexus/quickjs-oxide --name qjs --alias quickjs-oxide
           https://github.com/quickjs-ng/quickjs --name qjs --alias qjs-ng
+          https://github.com/Ray-D-Song/quickjs-cpjit --name qjs --alias qjs-cpjit
           https://github.com/ahaoboy/quickjs-build
           https://github.com/oracle/graaljs --name graaljs --alias graaljs
     - name: install ladybird

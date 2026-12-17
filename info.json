@@ -68,6 +68,14 @@
     "lang": "c"
   },
   {
+    "name": "quickjs-cpjit",
+    "bin": "qjs-cpjit",
+    "description": "QuickJS-NG fork with a Copy-and-Patch JIT (x86_64 & ARM64) and JSShape 4-way polymorphic inline caching",
+    "install": "https://github.com/Ray-D-Song/quickjs-cpjit",
+    "url": "https://github.com/Ray-D-Song/quickjs-cpjit",
+    "lang": "c"
+  },
+  {
     "name": "mujs",
     "description": "An embeddable Javascript interpreter in C",
     "install": "https://github.com/ahaoboy/mujs-build",
